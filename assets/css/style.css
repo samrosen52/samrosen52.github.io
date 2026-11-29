@@ -1,7 +1,184 @@
+
+/* ===== Theme colors =====
+   Light is the base. Dark applies when the browser prefers dark
+   (unless the visitor chose light), or when the visitor chose dark. */
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+    --card-bg: #f9f9f9;
+    --card-text: #111111;
+    --btn-bg: #111111;
+    --btn-text: #ffffff;
+    --btn-hover: #333333;
+    color-scheme: light;
+}
+
+/* Browser says dark, and the visitor hasn't forced light */
+@media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) {
+        --bg: #111111;
+        --text: #f0f0f0;
+        --card-bg: #1e1e1e;
+        --card-text: #f0f0f0;
+        --btn-bg: #f0f0f0;
+        --btn-text: #111111;
+        --btn-hover: #cccccc;
+        color-scheme: dark;
+    }
+}
+
+/* Visitor forced dark with the toggle */
+:root.dark-mode {
+    --bg: #111111;
+    --text: #f0f0f0;
+    --card-bg: #1e1e1e;
+    --card-text: #f0f0f0;
+    --btn-bg: #f0f0f0;
+    --btn-text: #111111;
+    --btn-hover: #cccccc;
+    color-scheme: dark;
+}
+
+/* ===== General ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.project {
+    background-color: var(--card-bg);
+    color: var(--card-text);
+    transition: background-color 0.2s ease, color 0.2s ease;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: black;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Hide navbar when scrolling down */
+.nav-hidden {
+    transform: translateY(-100%);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    position: relative;
+}
+
+/* nav a:link etc. so these beat the GoldenRod body-link rules below */
+nav a,
+nav a:link,
+nav a:visited {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #333;
+    color: white;
+}
+
+/* ===== Dropdown Menu ===== */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #555;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ===== Dark Mode Toggle Button ===== */
+#darkModeBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#darkModeBtn:hover {
+    background: var(--btn-hover);
+}
+
+/* ===== Links in body ===== */
+a:link,
+a:visited,
+a:active {
+    color: GoldenRod;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #eed69b;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+
+
 /* General Styles */
 
 /* Default styles */
-body {
+/*body {
     font-family: 'Poppins', san-serif;
     margin: 0;
     padding: 0;
@@ -97,7 +274,7 @@ section {
 } */
 
 /* Navigation Bar */
-nav {
+/*nav {
     position: fixed;
     top: 0;
     width: 100%;
@@ -109,13 +286,13 @@ nav {
 }
 
 /* Hide navbar when scrolling down */
-.nav-hidden {
+/*.nav-hidden {
     transform: translateY(-100%);
     transition: transform 0.3s ease-in-out;
 }
 
 /* Navigation Links */
-nav ul {
+/*nav ul {
     list-style: none;
     display: flex;
     justify-content: center;
@@ -140,7 +317,7 @@ nav a:hover {
 }
 
 /* Dropdown Menu */
-.dropdown {
+/*.dropdown {
     position: relative;
 }
 
@@ -169,7 +346,7 @@ nav a:hover {
 }
 
 /* Dark Mode Toggle Button */
-#darkModeBtn {
+/*#darkModeBtn {
     position: fixed;
     bottom: 20px;
     right: 20px;
@@ -198,7 +375,7 @@ nav a:hover {
 
 
 /*Links in body */
-a:link {
+/*a:link {
   color: GoldenRod;
   background-color: transparent;
   text-decoration: underline;
@@ -248,7 +425,7 @@ a:active {
 } */
 
 /* HTML Styles */
-html.dark-mode {
+/*html.dark-mode {
   background-color: #111;
   color: #f0f0f0;
 }
