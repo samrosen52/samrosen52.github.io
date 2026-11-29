@@ -1,11 +1,11 @@
 ---
-title: "Project 4"
+title: "Pollyanna"
 layout: project
 permalink: /projects/pollyanna/
 ---
 
 ## Overview
-This is an overview of my project.
+Hamiltonian secret Santa, with restrictions.
 
 ## Features
 - Feature 1
