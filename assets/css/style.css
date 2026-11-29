@@ -39,6 +39,11 @@
     color-scheme: dark;
 }
 
+iframe {
+  background-color: transparent;
+  color-scheme: dark;
+}
+
 /* ===== General ===== */
 body {
     font-family: 'Poppins', sans-serif;
