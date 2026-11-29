@@ -1,7 +1,7 @@
 ---
 title: "Project 1"
 layout: project
-permalink: /projects/project1/
+permalink: /projects/gsds/
 ---
 
 ## Overview
