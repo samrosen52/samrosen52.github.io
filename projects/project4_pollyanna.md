@@ -1,5 +1,5 @@
 ---
-title: "Pollyanna"
+title: "Project 4: Pollyanna"
 layout: project
 permalink: /projects/pollyanna/
 ---
