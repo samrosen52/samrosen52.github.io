@@ -1,7 +1,7 @@
 ---
 title: "Project 4"
 layout: project
-permalink: /projects/project4/
+permalink: /projects/pollyanna/
 ---
 
 ## Overview
@@ -12,4 +12,4 @@ This is an overview of my project.
 - Feature 2
 - Feature 3
 
-[Check it out](https://github.com/samrosen52/NHANES)
+[Check it out](https://github.com/samrosen52/pollyanna)
