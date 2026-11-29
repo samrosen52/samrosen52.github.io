@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: index
 title: Contact
 permalink: /contact/
 ---
