@@ -1,3 +1,7 @@
+
+
+
+
 /* ===== Theme colors =====
    Light is the base. Dark applies when the browser prefers dark
    (unless the visitor chose light), or when the visitor chose dark. */
@@ -53,7 +57,6 @@ main {
   /* Ensures text inside the section is left-aligned */
   text-align: left;
 }
-
 
 body {
     font-family: 'Poppins', sans-serif;
@@ -113,10 +116,7 @@ nav li {
     position: relative;
 }
 
-/* nav a:link etc. so these beat the GoldenRod body-link rules below */
-nav a,
-nav a:link,
-nav a:visited {
+nav a {
     text-decoration: none;
     color: white;
     padding: 10px 15px;
@@ -126,7 +126,6 @@ nav a:visited {
 
 nav a:hover {
     background-color: #333;
-    color: white;
 }
 
 /* ===== Dropdown Menu ===== */
@@ -144,6 +143,9 @@ nav a:hover {
 }
 
 .dropdown-content a {
+    color: white;
+    padding: 10px 15px;
+    display: block;
     text-align: left;
 }
 
