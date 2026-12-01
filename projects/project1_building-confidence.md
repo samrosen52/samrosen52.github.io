@@ -16,4 +16,4 @@ Flipped files to long and compressed into parquet using zstd compression.
 - Parameterized SQL queries pull, weight, and summarize important analysis variables.
 - Creating confidence intervals for both numeric and categorical variables.
 
-[Check it out](https://github.com/samrosen52/building-confidence)
+[Check it out]([https://github.com/samrosen52/building-confidence](https://github.com/samrosen52/building_confidence))
