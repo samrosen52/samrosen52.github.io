@@ -26,7 +26,7 @@ Flipped files to long and compressed into parquet using zstd compression.
 
 Write about problem here, and any background research I had to do for this project.
 
-Coming from epidemiological survey work, I loved the ease with which I could use packages like `gtsummary()`. I built many custom wrappers for `gtsummary()` functions to generate tables with unweighted frequencies and weighted proportions and confidence intervals.
+Coming from epidemiological survey work, I loved the ease with which I could use packages like `gtsummary`. I built many custom wrappers for `gtsummary` functions to generate tables with unweighted frequencies and weighted proportions and confidence intervals.
 
 I had trouble adapting my previous R workflows to Medicare & Medicaid claims datasets. This data lake was thousands of times larger than my survey research work. I could not fit it all into my R memory. After attempts with `dbplyr`, `data.table`, `arrow`, and even trying to create smaller versions of our 100 GB `.sas7bdat` files, I could not use my regular workflows.
 
