@@ -43,10 +43,28 @@
 }
 
 /* ===== General ===== */
+
+
+/* Prevent a horizontal scrollbar while sections are offscreen to the right */
+
 main {
   /* If main uses flexbox or grid to center child elements */
   display: block; /* Or use justify-content: flex-start; / place-items: start; */
   text-align: left;
+  overflow-x: clip;
+}
+
+.js-reveal .reveal-section {
+  opacity: 0;
+  transform: translateX(100vw);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.6s ease;
+  will-change: transform, opacity;
+}
+
+.js-reveal .reveal-section.is-visible {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 .content {
