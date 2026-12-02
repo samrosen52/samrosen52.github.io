@@ -9,9 +9,9 @@ permalink: /projects/building-confidence/
 This R package depends on duckdb and DBI to navigate variables within data lakes. It also helps create confidence intervals for different types of variables.
 
 ## Features
-- Data exploration arm grabs a number of rows to study outcome.
-- Parameterized SQL queries pull, weight, and summarize important analysis variables.
-- Creating confidence intervals for both numeric and categorical variables.
+- Data exploration arm grabs a number of rows to study outcomes.
+- Parameterized SQL query arm creates weighted summaries of selected analysis variables.
+- Statistical arm calculates confidence intervals and p-values for both numeric and categorical variables.
 
 
 ## Overview & Context
@@ -24,11 +24,32 @@ Flipped files to long and compressed into parquet using zstd compression.
 
 ## Problem & Research
 
+Write about problem here, and any background research I had to do for this project.
 
+Coming from epidemiological survey work, I loved the ease with which I could use packages like `gtsummary()`. I built many custom wrappers for `gtsummary()` functions to generate tables with unweighted frequencies and weighted proportions and confidence intervals.
+
+I had trouble adapting my previous R workflows to Medicare & Medicaid claims datasets. This data lake was thousands of times larger than my survey research work. I could not fit it all into my R memory. After attempts with `dbplyr`, `data.table`, `arrow`, and even trying to create smaller versions of our 100 GB `.sas7bdat` files, I could not use my regular workflows.
+
+I started to pick up `SQL` and `.parquet` compression techniques.
 
 ## Approach & Process
 
+While I had dabbled with `SQL` before in my `ArcGIS` days, I had never before written `SQL` scripts. I used `DBI` as my DataBase Interface and `duckdb` as my Database Management System (DBMS).
 
+```r
+sql_query <- "COPY(
+  SELECT *
+  FROM 'dataset.parquet'
+)
+TO 'dataset_v2.parquet'
+(FORMAT PARQUET)
+"
+
+dbExecute(con, sql_query)
+
+```
+
+Write about my approach and process here.
 
 ## Solution & Deliverables
 
