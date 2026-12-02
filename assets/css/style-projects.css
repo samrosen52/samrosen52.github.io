@@ -54,7 +54,7 @@ main {
   overflow-x: clip;
 }
 
-.js-reveal .reveal-section {
+.js-reveal .reveal-inner {
   opacity: 0;
   transform: translateX(100vw);
   transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
@@ -62,7 +62,7 @@ main {
   will-change: transform, opacity;
 }
 
-.js-reveal .reveal-section.is-visible {
+.js-reveal .reveal-section.is-visible .reveal-inner {
   opacity: 1;
   transform: translateX(0);
 }
