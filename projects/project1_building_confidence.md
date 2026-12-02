@@ -4,6 +4,10 @@ layout: project
 permalink: /projects/building-confidence/
 ---
 
+# Project 1: Building Confidence
+
+This R package depends on duckdb and DBI to navigate variables within data lakes. It also helps create confidence intervals for different types of variables.
+
 ## Overview
 This collection of R scripts forms the core of my day-to-day research work. Helper functions automate SQL pulls and reduce memory strain in shared environments.
 
