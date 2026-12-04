@@ -1,26 +1,45 @@
 ---
-layout: default
-title: Projects
 permalink: /projects/
 ---
-
-<section class="projects-page">
-  <header class="projects-header">
-    <h1>Projects</h1>
-    <p>More things I've built and experimented with.</p>
-  </header>
-
-  <div class="project-grid">
-    {% for item in site.data.projects %}
-    <article class="project project-card">
-      <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
-      <p>{{ item.description }}</p>
-      <ul class="project-tags">
-        {% for tag in item.tags %}
-        <li>{{ tag }}</li>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="/assets/js/nav-bar-move.js"></script>
+    <script src="/assets/js/dark-mode.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Sam Rosenberg</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% include nav.html %}
+    <br>
+    <br>
+    <header>
+        <h1>Projects</h1>
+        <p>More of my work in health, cities, and data.</p>
+    </header>
+    <main>
+        <section class="project-grid">
+        {% for item in site.data.projects %}
+            <div class="project project-card">
+                <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+                <p>{{ item.description }}</p>
+                <ul class="project-tags">
+                {% for tag in item.tags %}
+                    <li>{{ tag }}</li>
+                {% endfor %}
+                </ul>
+            </div>
         {% endfor %}
-      </ul>
-    </article>
-    {% endfor %}
-  </div>
-</section>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
+    </footer>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+</body>
+</html>
