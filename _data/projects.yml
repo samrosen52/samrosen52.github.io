@@ -1,0 +1,16 @@
+
+
+- title: "Project One"
+  description: "A sentence or two on what it does and why you built it."
+  url: "https://github.com/samrosen52/project-one"
+  tags: ["Python", "CLI"]
+
+- title: "Project Two"
+  description: "Mention the problem it solves or something you learned."
+  url: "https://github.com/samrosen52/project-two"
+  tags: ["JavaScript"]
+
+- title: "Project Three"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://github.com/samrosen52/project-three"
+  tags: ["HTML", "CSS", "Jekyll"]
