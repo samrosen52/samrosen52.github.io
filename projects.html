@@ -14,34 +14,6 @@ permalink: /projects/
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
-    <script>
-(function () {
-    const cards = document.querySelectorAll('.project-card');
-    const bar = document.getElementById('tagFilters');
-    const tagsOf = card =>
-        [...card.querySelectorAll('.project-tags li')].map(li => li.textContent.trim());
-
-    const tags = [...new Set([...cards].flatMap(tagsOf))]
-        .sort((a, b) => a.localeCompare(b));
-
-    ['All', ...tags].forEach(tag => {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.textContent = tag;
-        button.setAttribute('aria-pressed', tag === 'All');
-
-        button.addEventListener('click', () => {
-            cards.forEach(card => {
-                card.hidden = tag !== 'All' && !tagsOf(card).includes(tag);
-            });
-            bar.querySelectorAll('button').forEach(b =>
-                b.setAttribute('aria-pressed', b === button));
-        });
-
-        bar.appendChild(button);
-    });
-})();
-</script>
 <body>
     {% include nav.html %}
     <br>
@@ -70,5 +42,30 @@ permalink: /projects/
         <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
     </footer>
     <button id="darkModeBtn">Toggle Dark Mode</button>
+    <script>
+    (function () {
+        const cards = document.querySelectorAll('.project-card');
+        const bar = document.getElementById('tagFilters');
+        const tagsOf = card =>
+            [...card.querySelectorAll('.project-tags li')].map(li => li.textContent.trim());
+        const tags = [...new Set([...cards].flatMap(tagsOf))]
+            .sort((a, b) => a.localeCompare(b));
+
+        ['All', ...tags].forEach(tag => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.textContent = tag;
+            button.setAttribute('aria-pressed', tag === 'All');
+            button.addEventListener('click', () => {
+                cards.forEach(card => {
+                    card.hidden = tag !== 'All' && !tagsOf(card).includes(tag);
+                });
+                bar.querySelectorAll('button').forEach(b =>
+                    b.setAttribute('aria-pressed', b === button));
+            });
+            bar.appendChild(button);
+        });
+    })();
+    </script>
 </body>
 </html>
