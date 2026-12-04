@@ -1,5 +1,3 @@
-
-
 - title: "Project 1: Building Confidence"
   description: "Pulling confidence intervals straight from the database."
   url: "https://samrosen52.github.io/projects/building-confidence/"
@@ -8,12 +6,12 @@
 - title: "Project 2: NHANES"
   description: "Cluster of risk by income & education."
   url: "https://samrosen52.github.io/projects/nhanes/"
-  tags: ["R", "epidemiology"]
+  tags: ["R", "Epidemiology"]
 
 - title: "Project 3: GSDS"
   description: "Survey on global social determinants of health."
   url: "https://samrosen52.github.io/projects/gsds/"
-  tags: ["R", "epidemiology", "survey"]
+  tags: ["R", "Epidemiology", "Survey"]
 
 - title: "Project 4: Pollyanna"
   description: "Secret Santa Hamiltonian loop."
