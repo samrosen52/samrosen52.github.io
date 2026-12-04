@@ -73,6 +73,93 @@ section {
     max-width: 600px;
     border-radius: 10px;
 }
+/* Add BELOW your existing .project rule */
+
+.projects-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.projects-header {
+    text-align: center;
+    margin: 40px 0 24px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+    gap: 20px;
+}
+
+/* Two classes, so these override .project's margin and width */
+.project.project-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    margin: 0;
+    max-width: none;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    transition: background-color 0.2s ease, color 0.2s ease,
+                transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.project-card h2 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Makes the whole card clickable */
+.project-card h2 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+}
+
+.project-card h2 a:focus-visible::after {
+    outline: 2px solid currentColor;
+}
+
+.project-card p {
+    margin: 0 0 16px;
+    line-height: 1.6;
+}
+
+/* margin-top: auto lines the tags up along the bottom */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: auto 0 0;
+    padding: 0;
+}
+
+.project-tags li {
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border: 1px solid rgba(128, 128, 128, 0.4);
+    border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project.project-card { transition: none; }
+    .project-card:hover,
+    .project-card:focus-within { transform: none; }
+}
 
 /* ===== Navigation Bar ===== */
 nav {
