@@ -265,3 +265,19 @@ a:hover {
     background-color: transparent;
     text-decoration: underline;
 }
+
+
+/* Additional project.lift-card */
+project.lift-card,
+.project.project-card {
+    position: relative;
+}
+
+.project.lift-card h3 a::after,
+.project.project-card h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    cursor: pointer;
+}
