@@ -1,16 +1,46 @@
 
 
-- title: "Project One"
+- title: "Project 1: Building Confidence"
   description: "A sentence or two on what it does and why you built it."
-  url: "https://github.com/samrosen52/project-one"
+  url: "https://samrosen52.github.io/projects/building-confidence/"
   tags: ["Python", "CLI"]
 
-- title: "Project Two"
+- title: "Project 2: NHANES"
   description: "Mention the problem it solves or something you learned."
-  url: "https://github.com/samrosen52/project-two"
+  url: "https://samrosen52.github.io/projects/nhanes/"
   tags: ["JavaScript"]
 
-- title: "Project Three"
+- title: "Project 3: GSDS"
   description: "Keep descriptions similar in length for a tidy grid."
-  url: "https://github.com/samrosen52/project-three"
+  url: "https://samrosen52.github.io/projects/gsds/"
+  tags: ["HTML", "CSS", "Jekyll"]
+
+- title: "Project 4: Pollyanna"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://samrosen52.github.io/projects/pollyanna/"
+  tags: ["HTML", "CSS", "Jekyll"]
+
+- title: "Project 5: Cribbage Simulator"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://samrosen52.github.io/projects/cribbage-simulator"
+  tags: ["HTML", "CSS", "Jekyll"]
+  
+- title: "Project 6: mantaRay"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://samrosen52.github.io/projects/mantaRay"
+  tags: ["HTML", "CSS", "Jekyll"]
+
+- title: "Project 7: Resume Builder"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://samrosen52.github.io/projects/resume-builder/"
+  tags: ["HTML", "CSS", "Jekyll"]
+
+- title: "Project 8: Electric Bill Analysis"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "hhttps://samrosen52.github.io/projects/electric-bill-analysis/"
+  tags: ["HTML", "CSS", "Jekyll"]
+
+- title: "Project 0: Project Template"
+  description: "Keep descriptions similar in length for a tidy grid."
+  url: "https://samrosen52.github.io/projects/project-template/"
   tags: ["HTML", "CSS", "Jekyll"]
