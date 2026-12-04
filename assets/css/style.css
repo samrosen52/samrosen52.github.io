@@ -5,7 +5,7 @@
 :root {
     --bg: #ffffff;
     --text: #111111;
-    --card-bg: #00F0FF;
+    --card-bg: #2e86ab;
     --card-text: #f0f0f0;
     --btn-bg: #111111;
     --btn-text: #ffffff;
@@ -237,7 +237,7 @@ nav a,
 nav a:link,
 nav a:visited {
     text-decoration: none;
-    color: #00F0FF;
+    color: GoldenRod;
     padding: 10px 15px;
     display: block;
     transition: background 0.3s;
