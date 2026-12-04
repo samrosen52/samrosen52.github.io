@@ -288,5 +288,34 @@ project.lift-card,
     cursor: pointer;
 }
 
+.tag-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 16px;
+}
+
+.tag-filters button {
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 5px 14px;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.tag-filters button[aria-pressed="true"] {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+}
+
+/* Needed because the cards use display: flex */
+.project.project-card[hidden] {
+    display: none;
+}
+
 
 
