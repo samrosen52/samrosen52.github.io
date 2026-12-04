@@ -1,44 +1,44 @@
 - title: "Project 1: Building Confidence"
   description: "Pulling confidence intervals straight from the database."
-  url: "https://samrosen52.github.io/projects/building-confidence/"
+  url: "/projects/building-confidence/"
   tags: ["R", "SQL", "duckdb"]
 
 - title: "Project 2: NHANES"
   description: "Cluster of risk by income & education."
-  url: "https://samrosen52.github.io/projects/nhanes/"
+  url: "/projects/nhanes/"
   tags: ["R", "Epidemiology"]
 
 - title: "Project 3: GSDS"
   description: "Survey on global social determinants of health."
-  url: "https://samrosen52.github.io/projects/gsds/"
+  url: "/projects/gsds/"
   tags: ["R", "Epidemiology", "Survey"]
 
 - title: "Project 4: Pollyanna"
   description: "Secret Santa Hamiltonian loop."
-  url: "https://samrosen52.github.io/projects/pollyanna/"
+  url: "/projects/pollyanna/"
   tags: ["HTML", "CSS", "Jekyll"]
 
 - title: "Project 5: Cribbage Simulator"
   description: "What's the best hand to keep?"
-  url: "https://samrosen52.github.io/projects/cribbage-simulator"
+  url: "/projects/cribbage-simulator"
   tags: ["R", "Julia"]
   
 - title: "Project 6: mantaRay"
   description: "How far can you swim in a straight line?"
-  url: "https://samrosen52.github.io/projects/mantaRay"
+  url: "/projects/mantaRay"
   tags: ["R", "Python", "GIS"]
 
 - title: "Project 7: Resume Builder"
   description: "Building a custom resume from job descriptions."
-  url: "https://samrosen52.github.io/projects/resume-builder/"
+  url: "/projects/resume-builder/"
   tags: ["LaTeX", "Python"]
 
 - title: "Project 8: Electric Bill Analysis"
   description: "How much does my AC cost? How about my dryer?"
-  url: "hhttps://samrosen52.github.io/projects/electric-bill-analysis/"
+  url: "/projects/electric-bill-analysis/"
   tags: ["R", "RWE", "Data Visualization"]
 
 - title: "Project 0: Project Template"
   description: "A template for my projects to test updates on."
-  url: "https://samrosen52.github.io/projects/project-template/"
+  url: "/projects/project-template/"
   tags: ["Lorem", "Ipsum"]
