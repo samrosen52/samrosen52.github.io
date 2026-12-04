@@ -1,0 +1,26 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+
+<section class="projects-page">
+  <header class="projects-header">
+    <h1>Projects</h1>
+    <p>More things I've built and experimented with.</p>
+  </header>
+
+  <div class="project-grid">
+    {% for item in site.data.projects %}
+    <article class="project project-card">
+      <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
+      <p>{{ item.description }}</p>
+      <ul class="project-tags">
+        {% for tag in item.tags %}
+        <li>{{ tag }}</li>
+        {% endfor %}
+      </ul>
+    </article>
+    {% endfor %}
+  </div>
+</section>
