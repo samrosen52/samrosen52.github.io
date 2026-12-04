@@ -193,6 +193,16 @@ section {
     .project.lift-card:hover,
     .project.lift-card:focus-within { transform: none; }
 }
+
+.project.lift-card {
+    border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.lift-card h3,
+.lift-card p {
+    color: inherit;
+}
+
 /* ===== Navigation Bar ===== */
 nav {
     position: fixed;
