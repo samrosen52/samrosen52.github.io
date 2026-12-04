@@ -317,5 +317,9 @@ project.lift-card,
     display: none;
 }
 
+.project-card .project-tags li {
+    border: 1px solid var(--card-text);
+}
+
 
 
