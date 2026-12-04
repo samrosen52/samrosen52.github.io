@@ -51,17 +51,27 @@ permalink: /projects/
         const tags = [...new Set([...cards].flatMap(tagsOf))]
             .sort((a, b) => a.localeCompare(b));
 
+        cards.forEach((card, i) => card.style.viewTransitionName = `card-${i}`);
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
         ['All', ...tags].forEach(tag => {
             const button = document.createElement('button');
             button.type = 'button';
             button.textContent = tag;
             button.setAttribute('aria-pressed', tag === 'All');
             button.addEventListener('click', () => {
-                cards.forEach(card => {
-                    card.hidden = tag !== 'All' && !tagsOf(card).includes(tag);
-                });
-                bar.querySelectorAll('button').forEach(b =>
-                    b.setAttribute('aria-pressed', b === button));
+                const update = () => {
+                    cards.forEach(card => {
+                        card.hidden = tag !== 'All' && !tagsOf(card).includes(tag);
+                    });
+                    bar.querySelectorAll('button').forEach(b =>
+                        b.setAttribute('aria-pressed', b === button));
+                };
+                if (document.startViewTransition && !calm.matches) {
+                    document.startViewTransition(update);
+                } else {
+                    update();
+                }
             });
             bar.appendChild(button);
         });
