@@ -17,7 +17,9 @@ Quick sentence overview of project
 ## Overview & Context
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ## Problem & Research
@@ -25,13 +27,17 @@ Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov c
 ### Write about problem here, and any background research I had to do for this project.
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ## Approach & Process
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ```r
@@ -92,13 +98,17 @@ laboris_nisi(dolor_plot)
 ```
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ## Solution & Deliverables
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ## Outcome & Reflection
@@ -106,31 +116,41 @@ Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov c
 ### What do I like about this project?
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ### How does this project exhibit my work the best?
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ### What would I change about this project?
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ### What are my next steps with this project?
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 ## Additional Notes
 
 Lorem ipsum spatial epidemiology tibble tibble cohort prevalence incidence rate, tidyverse spatial autocorrelation Moran's I transit-oriented development. Multivariate Cox proportional hazards regression dplyr::mutate() census tract walkability index zoning variance, shapefile geopackage sf::st_join() morbidity mortality surveillance. Longitudinal panel dataset confounding bias propensity score matching mixed-effects generalized linear model, ggplot2 choropleth buffer zone municipal infrastructure.
+
 Dolor sit amet geocoded electronic health records stratified sampling odds ratio confidence interval, R Markdown reproducible pipeline Docker container parquet file. Urban heat island effect greenspace proximity socioeconomic deprivation index, tidycensus raster extraction kriging interpolation vector grid. Epidemiological curve R0 reproduction number contact tracing network graph, Euclidean distance isochrone commute shed land-use mix.
+
 Consectetur adipiscing elit hierarchical Bayesian spatio-temporal model Markov chain Monte Carlo posterior distribution, data.table vectorization memory allocation parallel processing. Fine particulate matter PM2.5 exposure assessment ambient air quality monitoring station, active transportation bike lane density pedestrian fatality rate. Synthetic control group difference-in-differences causal inference counterfactual, terra spatial join bounding box coordinate reference system WGS84.
 
 
