@@ -1,4 +1,3 @@
-
 /* ===== Theme colors =====
    Light is the base. Dark applies when the browser prefers dark
    (unless the visitor chose light), or when the visitor chose dark. */
@@ -74,62 +73,62 @@ section {
     border-radius: 10px;
 }
 
-.projects-page {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 16px;
-}
-
-.projects-header {
-    text-align: center;
-    margin: 40px 0 24px;
-}
-
+/* ===== Project cards (home + projects page) ===== */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
     gap: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
 }
 
-/* Two classes, so these override .project's margin and width */
-.project.project-card {
+.project.project-card,
+.project.lift-card {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
-    margin: 0;
-    max-width: none;
     border: 1px solid rgba(128, 128, 128, 0.2);
     transition: background-color 0.2s ease, color 0.2s ease,
                 transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.project-card:hover,
-.project-card:focus-within {
+.project.project-card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    margin: 0;
+    max-width: none;
+}
+
+.project.project-card:hover,
+.project.project-card:focus-within,
+.project.lift-card:hover,
+.project.lift-card:focus-within {
     transform: translateY(-4px);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
 }
 
-.project-card h2 {
-    margin: 0 0 8px;
-    font-size: 1.2rem;
-}
-
-.project-card h2 a {
+.project.project-card a,
+.project.lift-card a {
     color: inherit;
     text-decoration: none;
 }
 
-/* Makes the whole card clickable */
-.project-card h2 a::after {
+/* Stretches the link over the whole card */
+.project.project-card a::after,
+.project.lift-card a::after {
     content: "";
     position: absolute;
     inset: 0;
     border-radius: 10px;
 }
 
-.project-card h2 a:focus-visible::after {
+.project.project-card a:focus-visible::after,
+.project.lift-card a:focus-visible::after {
     outline: 2px solid currentColor;
+}
+
+.project-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
 }
 
 .project-card p {
@@ -137,10 +136,10 @@ section {
     line-height: 1.6;
 }
 
-/* margin-top: auto lines the tags up along the bottom */
 .project-tags {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 6px;
     list-style: none;
     margin: auto 0 0;
@@ -155,52 +154,12 @@ section {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .project.project-card { transition: none; }
-    .project-card:hover,
-    .project-card:focus-within { transform: none; }
-}
-.project.lift-card {
-    position: relative;
-    transition: background-color 0.2s ease, color 0.2s ease,
-                transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.project.lift-card:hover,
-.project.lift-card:focus-within {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
-}
-
-.lift-card h3 a {
-    color: inherit;
-    text-decoration: none;
-}
-
-/* Stretches the link over the whole card */
-.lift-card h3 a::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 10px;
-}
-
-.lift-card h3 a:focus-visible::after {
-    outline: 2px solid currentColor;
-}
-
-@media (prefers-reduced-motion: reduce) {
+    .project.project-card,
     .project.lift-card { transition: none; }
+    .project.project-card:hover,
+    .project.project-card:focus-within,
     .project.lift-card:hover,
     .project.lift-card:focus-within { transform: none; }
-}
-
-.project.lift-card {
-    border: 1px solid rgba(128, 128, 128, 0.2);
-}
-
-.lift-card h3,
-.lift-card p {
-    color: inherit;
 }
 
 /* ===== Navigation Bar ===== */
@@ -306,7 +265,3 @@ a:hover {
     background-color: transparent;
     text-decoration: underline;
 }
-
-
-
-
