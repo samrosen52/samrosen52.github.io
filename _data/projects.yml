@@ -1,46 +1,46 @@
 
 
 - title: "Project 1: Building Confidence"
-  description: "A sentence or two on what it does and why you built it."
+  description: "Pulling confidence intervals straight from the database."
   url: "https://samrosen52.github.io/projects/building-confidence/"
-  tags: ["Python", "CLI"]
+  tags: ["R", "SQL", "duckdb"]
 
 - title: "Project 2: NHANES"
-  description: "Mention the problem it solves or something you learned."
+  description: "Cluster of risk by income & education."
   url: "https://samrosen52.github.io/projects/nhanes/"
-  tags: ["JavaScript"]
+  tags: ["R", "epidemiology"]
 
 - title: "Project 3: GSDS"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "Survey on global social determinants of health."
   url: "https://samrosen52.github.io/projects/gsds/"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["R", "epidemiology", "survey"]
 
 - title: "Project 4: Pollyanna"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "Secret Santa Hamiltonian loop."
   url: "https://samrosen52.github.io/projects/pollyanna/"
   tags: ["HTML", "CSS", "Jekyll"]
 
 - title: "Project 5: Cribbage Simulator"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "What's the best hand to keep?"
   url: "https://samrosen52.github.io/projects/cribbage-simulator"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["R", "Julia"]
   
 - title: "Project 6: mantaRay"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "How far can you swim in a straight line?"
   url: "https://samrosen52.github.io/projects/mantaRay"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["R", "Python", "GIS"]
 
 - title: "Project 7: Resume Builder"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "Building a custom resume from job descriptions."
   url: "https://samrosen52.github.io/projects/resume-builder/"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["LaTeX", "Python"]
 
 - title: "Project 8: Electric Bill Analysis"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "How much does my AC cost? How about my dryer?"
   url: "hhttps://samrosen52.github.io/projects/electric-bill-analysis/"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["R", "RWE", "Data Visualization"]
 
 - title: "Project 0: Project Template"
-  description: "Keep descriptions similar in length for a tidy grid."
+  description: "A template for my projects to test updates on."
   url: "https://samrosen52.github.io/projects/project-template/"
-  tags: ["HTML", "CSS", "Jekyll"]
+  tags: ["Lorem", "Ipsum"]
