@@ -45,14 +45,6 @@ iframe {
 }
 
 /* ===== General ===== */
-.content {
-  /* Overrides 'margin: 0 auto;' which centers block elements */
-  margin-left: 0;
-  margin-right: auto;
-  
-  /* Ensures text inside the section is left-aligned */
-  text-align: left;
-}
 
 body {
     font-family: 'Poppins', sans-serif;
@@ -62,6 +54,7 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
     padding-left: env(safe-area-inset-left);
     padding-right: env(safe-area-inset-right);
+   
 }
 
 header {
@@ -70,8 +63,10 @@ header {
 }
 
 section {
+    margin-left: 0;
+    margin-right: auto;
     padding: 40px;
-    text-align: center;
+    text-align: left;
 }
 
 .project {
