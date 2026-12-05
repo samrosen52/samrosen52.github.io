@@ -1,5 +1,5 @@
 ---
-title: "Project 8: Electric Bill Analysis"
+title: "Electric Bill Analysis"
 layout: project
 permalink: /projects/electric-bill-analysis/
 ---
