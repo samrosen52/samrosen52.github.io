@@ -1,0 +1,97 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="/assets/js/nav-bar-move.js"></script>
+    <script src="/assets/js/dark-mode.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Sam Rosenberg</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% include nav.html %}
+    <main class="home">
+        <header class="hero">
+            <img src="/assets/images/profile.jpg" alt="Sam Rosenberg" width="180" height="180">
+            <div>
+                <h1>Sam Rosenberg</h1>
+                <p>Exploring health and cities through data.</p>
+                <p class="actions">
+                    <a class="btn" href="/cv/">View CV</a>
+                    <a class="btn" href="/contact/">Get in touch</a>
+                </p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Featured Projects</h2>
+            <div class="grid">
+                <div class="project lift-card">
+                    <h3><a href="/projects/building-confidence/">Building Confidence</a></h3>
+                    <p>A collection of R functions that streamline work.</p>
+                </div>
+                <div class="project lift-card">
+                    <h3><a href="/projects/nhanes/">NHANES</a></h3>
+                    <p>Conception, standardization, and analysis of a nationwide study on cardiovascular health by socioeconomic status.</p>
+                </div>
+                <div class="project lift-card">
+                    <h3><a href="/projects/gsds/">GSDS</a></h3>
+                    <p>Discussing a global survey I built.</p>
+                </div>
+                <div class="project lift-card">
+                    <h3><a href="/projects/pollyanna/">Pollyanna</a></h3>
+                    <p>An app for building Hamiltonian loops with optional restrictions.</p>
+                </div>
+            </div>
+            <p><a href="/projects/">All projects →</a></p>
+        </section>
+
+        {% if site.data.publications %}
+        <section>
+            <h2>Selected Publications</h2>
+            <div class="grid grid-three">
+            {% for item in site.data.publications limit:3 %}
+                <div class="project lift-card">
+                    <h3><a href="{{ item.url }}"{% if item.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ item.title }}</a></h3>
+                    <p>{{ item.description }}</p>
+                </div>
+            {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+
+        <div class="split">
+            <section>
+                <h2>Currently Reading</h2>
+                {% for book in site.data.reading %}
+                <a class="book" href="{{ book.link }}" target="_blank" rel="noopener">
+                    {% if book.cover != "" %}<img src="{{ book.cover }}" alt="" loading="lazy">{% endif %}
+                    <span><strong>{{ book.title | escape }}</strong><br>{{ book.author | escape }}</span>
+                </a>
+                {% else %}
+                <p>Between books right now.</p>
+                {% endfor %}
+            </section>
+
+            <section>
+                <h2>Latest in Ceramics</h2>
+                {% assign piece = site.data.ceramics.first %}
+                <figure>
+                    <img src="{{ piece.image }}" alt="{{ piece.alt }}" loading="lazy">
+                    <figcaption>{{ piece.caption }}</figcaption>
+                </figure>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
+    </footer>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+</body>
+</html>
