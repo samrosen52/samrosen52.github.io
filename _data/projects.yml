@@ -1,3 +1,8 @@
+- title: "auto_summary"
+  description: "Pulling frequencies and percentages from a database."
+  url: "/projects/auto-summary/"
+  tags: ["R", "SQL", "duckdb"]
+
 - title: "Project 1: Building Confidence"
   description: "Pulling confidence intervals straight from the database."
   url: "/projects/building-confidence/"
