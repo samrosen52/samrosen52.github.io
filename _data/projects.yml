@@ -3,47 +3,47 @@
   url: "/projects/auto-summary/"
   tags: ["R", "SQL", "duckdb"]
 
-- title: "Project 1: Building Confidence"
+- title: "Building Confidence"
   description: "Pulling confidence intervals straight from the database."
   url: "/projects/building-confidence/"
   tags: ["R", "SQL", "duckdb"]
 
-- title: "Project 2: NHANES"
+- title: "NHANES"
   description: "Cluster of risk by income & education."
   url: "/projects/nhanes/"
   tags: ["R", "Epidemiology"]
 
-- title: "Project 3: GSDS"
+- title: "Global Social Determinants of Health Study"
   description: "Survey on global social determinants of health."
   url: "/projects/gsds/"
   tags: ["R", "Epidemiology", "Survey"]
 
-- title: "Project 4: Pollyanna"
+- title: "Pollyanna"
   description: "Secret Santa Hamiltonian loop."
   url: "/projects/pollyanna/"
   tags: ["HTML", "CSS", "Jekyll"]
 
-- title: "Project 5: Cribbage Simulator"
+- title: "Cribbage Simulator"
   description: "What's the best hand to keep?"
   url: "/projects/cribbage-simulator"
   tags: ["R", "Julia"]
   
-- title: "Project 6: mantaRay"
+- title: "mantaRay"
   description: "How far can you swim in a straight line?"
   url: "/projects/mantaRay"
   tags: ["R", "Python", "GIS"]
 
-- title: "Project 7: Resume Builder"
+- title: "Resume Builder"
   description: "Building a custom resume from job descriptions."
   url: "/projects/resume-builder/"
   tags: ["LaTeX", "Python"]
 
-- title: "Project 8: Electric Bill Analysis"
+- title: "Electric Bill Analysis"
   description: "How much does my AC cost? How about my dryer?"
   url: "/projects/electric-bill-analysis/"
   tags: ["R", "RWE", "Data Visualization"]
 
-- title: "Project 0: Project Template"
+- title: "Project Template"
   description: "A template for my projects to test updates on."
   url: "/projects/project-template/"
   tags: ["Lorem", "Ipsum"]
