@@ -1,5 +1,5 @@
 ---
-title: "Project 7: Resume Builder"
+title: "Resume Builder"
 layout: project
 permalink: /projects/resume-builder/
 ---
