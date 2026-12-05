@@ -1,5 +1,5 @@
 ---
-title: "Project 1: Building Confidence"
+title: "Building Confidence"
 layout: project
 permalink: /projects/building-confidence/
 ---
