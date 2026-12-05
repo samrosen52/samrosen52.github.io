@@ -22,8 +22,7 @@ def parse(xml):
     ]
 
 if __name__ == "__main__":
-    user = os.environ["GOODREADS_USER_ID"]
-    url = f"https://www.goodreads.com/review/list_rss/{user}?shelf=currently-reading"
+    url = os.environ["GOODREADS_FEED_URL"]
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(request, timeout=30) as response:
         books = parse(response.read())
