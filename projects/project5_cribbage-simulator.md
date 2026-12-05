@@ -1,5 +1,5 @@
 ---
-title: "Project 5: Cribbage Simulator"
+title: "Cribbage Simulator"
 layout: project
 permalink: /projects/cribbage-simulator/
 ---
