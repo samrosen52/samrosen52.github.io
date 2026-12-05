@@ -9,6 +9,7 @@
     --btn-bg: #111111;
     --btn-text: #ffffff;
     --btn-hover: #333333;
+    scrollbar-gutter: stable;
     color-scheme: light;
 }
 
