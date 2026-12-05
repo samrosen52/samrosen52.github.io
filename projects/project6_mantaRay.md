@@ -1,5 +1,5 @@
 ---
-title: "Project 6: mantaRay"
+title: "mantaRay"
 layout: project
 permalink: /projects/mantaRay/
 ---
