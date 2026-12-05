@@ -27,7 +27,7 @@ permalink: /publications/
         <section class="project-grid">
         {% for item in site.data.publications %}
             <div class="project project-card">
-                <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+                <h3><a href="{{ item.url }}"{% if item.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ item.title }}</a></h3>
                 <p>{{ item.description }}</p>
                 <ul class="project-tags">
                 {% for tag in item.tags %}
