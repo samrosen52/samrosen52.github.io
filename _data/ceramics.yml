@@ -1,0 +1,4 @@
+# The first entry shows on the home page. Add new pieces at the top.
+- image: "/assets/images/ceramics/latest.jpg"
+  alt: "Describe the piece for screen readers"
+  caption: "Piece name, glaze, month and year"
