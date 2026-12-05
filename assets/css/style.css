@@ -381,6 +381,10 @@ nav { view-transition-name: site-nav; }
 .home figure { margin: 0; }
 .home figure img { width: 100%; aspect-ratio: 4 / 5; max-width: 360px; object-fit: cover; border-radius: 10px; }
 
+.home .reading-widget a {
+    color: inherit;
+}
+
 @media (max-width: 700px) {
     .home .grid, .split { grid-template-columns: 1fr; }
 }
