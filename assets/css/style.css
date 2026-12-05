@@ -261,7 +261,7 @@ nav a:hover {
 a:link,
 a:visited,
 a:active {
-    color: ;
+    color: GoldenRod;
     background-color: transparent;
     text-decoration: underline;
 }
