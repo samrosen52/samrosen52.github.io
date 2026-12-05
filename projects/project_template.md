@@ -1,5 +1,5 @@
 ---
-title: "Project 0: Project Template"
+title: "Project Template"
 layout: project
 permalink: /projects/project-template/
 ---
