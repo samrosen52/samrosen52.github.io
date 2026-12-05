@@ -1,0 +1,8 @@
+.content {
+  /* Overrides 'margin: 0 auto;' which centers block elements */
+  margin-left: 0;
+  margin-right: auto;
+  
+  /* Ensures text inside the section is left-aligned */
+  text-align: left;
+}
