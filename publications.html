@@ -1,0 +1,81 @@
+---
+permalink: /publications/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="/assets/js/nav-bar-move.js"></script>
+    <script src="/assets/js/dark-mode.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Projects | Sam Rosenberg</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% include nav.html %}
+    <br>
+    <br>
+    <header>
+        <h1>Publications</h1>
+        <p>My publications.</p>
+    </header>
+    <main>
+        <div class="tag-filters" id="tagFilters"></div>
+        <section class="project-grid">
+        {% for item in site.data.publications %}
+            <div class="project project-card">
+                <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+                <p>{{ item.description }}</p>
+                <ul class="project-tags">
+                {% for tag in item.tags %}
+                    <li>{{ tag }}</li>
+                {% endfor %}
+                </ul>
+            </div>
+        {% endfor %}
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
+    </footer>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+    <script>
+    (function () {
+        const cards = document.querySelectorAll('.project-card');
+        const bar = document.getElementById('tagFilters');
+        const tagsOf = card =>
+            [...card.querySelectorAll('.project-tags li')].map(li => li.textContent.trim());
+        const tags = [...new Set([...cards].flatMap(tagsOf))]
+            .sort((a, b) => a.localeCompare(b));
+
+        cards.forEach((card, i) => card.style.viewTransitionName = `card-${i}`);
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+        ['All', ...tags].forEach(tag => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.textContent = tag;
+            button.setAttribute('aria-pressed', tag === 'All');
+            button.addEventListener('click', () => {
+                const update = () => {
+                    cards.forEach(card => {
+                        card.hidden = tag !== 'All' && !tagsOf(card).includes(tag);
+                    });
+                    bar.querySelectorAll('button').forEach(b =>
+                        b.setAttribute('aria-pressed', b === button));
+                };
+                if (document.startViewTransition && !calm.matches) {
+                    document.startViewTransition(update);
+                } else {
+                    update();
+                }
+            });
+            bar.appendChild(button);
+        });
+    })();
+    </script>
+</body>
+</html>
