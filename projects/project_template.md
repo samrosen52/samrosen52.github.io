@@ -1,7 +1,7 @@
 ---
 title: "Project Template"
 layout: project
-permalink: /projects/project-template/
+permalink: /projects/project0-project-template/
 ---
 
 # Project 0: Project Template
