@@ -5,21 +5,56 @@
     <script src="/assets/js/dark-mode.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Sam Rosenberg</title>
-    <link rel="stylesheet" href="/assets/css/style-projects.css">
+    <title>{{ page.title }} | Sam Rosenberg</title>
+    <meta name="description" content="{{ page.summary | escape }}">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/project.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="project-page">
     {% include nav.html %}
-        <br>
-        <br>
-  <main>
-    <section class="content">
-      {{ content }}
-    </section>
-  </main>
+    <main class="project-main">
+
+        <header class="project-hero">
+            <p class="back"><a href="/projects/">← All projects</a></p>
+            <h1>{{ page.title }}</h1>
+            {% if page.summary %}<p class="summary">{{ page.summary }}</p>{% endif %}
+
+            {% if page.tags %}
+            <ul class="project-tags">
+                {% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
+            </ul>
+            {% endif %}
+
+            {% if page.repo or page.demo %}
+            <p class="actions">
+                {% if page.repo %}<a class="btn" href="{{ page.repo }}" target="_blank" rel="noopener">View code</a>{% endif %}
+                {% if page.demo %}<a class="btn" href="{{ page.demo }}" target="_blank" rel="noopener">Live demo</a>{% endif %}
+            </p>
+            {% endif %}
+
+            {% if page.image %}
+            <figure class="hero-image">
+                <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}">
+            </figure>
+            {% endif %}
+        </header>
+
+        {% if page.role or page.timeline or page.tools %}
+        <div class="facts">
+            {% if page.role %}<div class="fact"><span>Role</span>{{ page.role }}</div>{% endif %}
+            {% if page.timeline %}<div class="fact"><span>Timeline</span>{{ page.timeline }}</div>{% endif %}
+            {% if page.tools %}<div class="fact"><span>Tools</span>{{ page.tools | join: ", " }}</div>{% endif %}
+        </div>
+        {% endif %}
+
+        <article class="project-body">
+            {{ content }}
+        </article>
+
+    </main>
     <footer>
         <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
     </footer>
