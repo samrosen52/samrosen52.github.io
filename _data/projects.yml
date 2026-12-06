@@ -8,7 +8,7 @@
   url: "/projects/building-confidence/"
   tags: ["R", "SQL", "duckdb"]
 
-- title: "NHANES"
+- title: "National Health and Nutrition Examination Survey (NHANES)"
   description: "Cluster of risk by income & education."
   url: "/projects/nhanes/"
   tags: ["R", "Epidemiology"]
