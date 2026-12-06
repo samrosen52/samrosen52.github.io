@@ -393,7 +393,7 @@ nav { view-transition-name: site-nav; }
 /* Background photo, fixed behind everything */
 .home-page::before {
     content: "";
-    position: sticky;
+    position: fixed;
     inset: 0;
     z-index: -1;
     background: url("/assets/images/background.jpeg") center / cover no-repeat;
