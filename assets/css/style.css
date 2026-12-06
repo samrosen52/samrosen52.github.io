@@ -389,3 +389,74 @@ nav { view-transition-name: site-nav; }
 @media (max-width: 700px) {
     .home .grid, .split { grid-template-columns: 1fr; }
 }
+
+/* Background photo, fixed behind everything */
+.home-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url("/assets/images/background.jpg") center / cover no-repeat;
+}
+
+/* Panels behind the text so it stays readable */
+.home-page .hero,
+.home-page .home section,
+.home-page footer {
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    border-radius: 16px;
+}
+
+.home-page .hero {
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.home-page .home section {
+    margin-bottom: 24px;
+    padding: 32px 24px;
+}
+
+/* Side-by-side sections: the gap is already handled */
+.home-page .split section {
+    margin-bottom: 0;
+}
+
+.home-page footer {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Dim the photo in dark mode */
+:root.dark-mode .home-page::before {
+    filter: brightness(0.55);
+}
+@media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) .home-page::before {
+        filter: brightness(0.55);
+    }
+}
+
+/* Buttons shrink slightly on hover and press */
+.home a.btn {
+    transition: transform 0.2s ease;
+}
+
+.home a.btn:hover,
+.home a.btn:focus-visible {
+    transform: scale(0.95);
+}
+
+.home a.btn:active {
+    transform: scale(0.92);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home a.btn { transition: none; }
+    .home a.btn:hover,
+    .home a.btn:focus-visible,
+    .home a.btn:active { transform: none; }
+}
