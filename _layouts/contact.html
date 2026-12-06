@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,19 +9,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Sam Rosenberg</title>
     <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="home-page">
     {% include nav.html %}
-        <br>
-        <br>
-  <main>
-    <section class="content">
-      {{ content }}
-    </section>
-  </main>
+    <main class="home">
+        <section class="hero">
+            <img src="/assets/images/profile.jpeg" alt="Sam Rosenberg" width="180" height="180">
+            <div>
+                {{ content }}
+            </div>
+        </section>
+    </main>
     <footer>
         <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
     </footer>
