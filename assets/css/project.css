@@ -77,7 +77,7 @@
     position: fixed;
     inset: 0;
     z-index: -1;
-    background: url("/assets/images/background.jpg") center / cover no-repeat;
+    background: url("/assets/images/background.jpeg") center / cover no-repeat;
 }
 .project-page .project-hero,
 .project-page .project-section { backdrop-filter: blur(6px); }
