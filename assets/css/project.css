@@ -1,0 +1,71 @@
+.project-main { max-width: 820px; margin: 0 auto; padding: 80px 20px 20px; }
+
+/* Same see-through panel as the home page */
+.project-hero,
+.facts .fact,
+.project-body,
+.project-page footer {
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    border-radius: 16px;
+}
+
+.project-hero { padding: 32px 24px; margin-bottom: 20px; text-align: center; }
+.project-hero h1 { margin: 8px 0; }
+.project-hero .back { margin: 0; text-align: left; font-size: 0.9rem; }
+.project-hero .summary { font-size: 1.1rem; margin: 0 auto 16px; max-width: 600px; }
+.project-hero .project-tags { justify-content: center; margin: 0 0 16px; }
+
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; }
+.project-tags li {
+    font-size: 0.75rem; padding: 3px 10px; border-radius: 999px;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.project-hero a.btn {
+    display: inline-block; margin: 4px; padding: 8px 18px; border-radius: 999px;
+    background: var(--btn-bg); color: var(--btn-text); text-decoration: none;
+    transition: transform 0.2s ease;
+}
+.project-hero a.btn:hover,
+.project-hero a.btn:focus-visible { transform: scale(0.95); }
+.project-hero a.btn:active { transform: scale(0.92); }
+
+.hero-image { margin: 24px 0 0; }
+.hero-image img { width: 100%; border-radius: 10px; display: block; }
+
+/* Quick facts: same blue cards as the home page */
+.facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); margin-bottom: 20px; }
+.facts .fact {
+    background: var(--card-bg); color: var(--card-text);
+    padding: 14px 18px; text-align: center;
+}
+.facts .fact span {
+    display: block; font-size: 0.7rem; letter-spacing: 0.08em;
+    text-transform: uppercase; opacity: 0.8; margin-bottom: 2px;
+}
+
+/* Body text: left aligned for reading */
+.project-body { padding: 8px 28px 28px; text-align: left; line-height: 1.7; }
+.project-body h2 {
+    margin: 36px 0 12px; padding-top: 24px;
+    border-top: 1px solid rgba(128, 128, 128, 0.3);
+}
+.project-body h2:first-child { border-top: 0; padding-top: 16px; margin-top: 0; }
+.project-body h3 { margin: 24px 0 8px; }
+.project-body img { max-width: 100%; border-radius: 10px; }
+.project-body figure { margin: 24px 0; }
+.project-body figure img { width: 100%; display: block; }
+.project-body figcaption { font-size: 0.85rem; opacity: 0.75; margin-top: 6px; text-align: center; }
+.project-body pre { overflow-x: auto; padding: 14px; border-radius: 10px; background: rgba(128, 128, 128, 0.15); }
+.project-body code { font-size: 0.9em; }
+
+/* Two images side by side, stacking on phones */
+.project-body .image-row { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); margin: 24px 0; }
+.project-body .image-row figure { margin: 0; }
+
+.project-page footer { max-width: 820px; margin: 0 auto 20px; padding: 12px; text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+    .project-hero a.btn { transition: none; }
+    .project-hero a.btn:hover, .project-hero a.btn:focus-visible, .project-hero a.btn:active { transform: none; }
+}
