@@ -59,6 +59,23 @@
         <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
     </footer>
     <button id="darkModeBtn">Toggle Dark Mode</button>
+    <script>
+    // Wrap each "##" heading and what follows it in its own rounded panel
+    (function () {
+        var body = document.querySelector('.project-body');
+        if (!body) return;
+        var kids = Array.from(body.children), section = null;
+        kids.forEach(function (el) {
+            if (el.tagName === 'H2' || !section) {
+                section = document.createElement('section');
+                section.className = 'project-section';
+                body.insertBefore(section, el);
+            }
+            section.appendChild(el);
+        });
+        body.classList.add('sectioned');
+    })();
+    </script>
     <script src="/assets/js/scroll-reveal.js"></script>
 </body>
 </html>
