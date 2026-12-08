@@ -11,12 +11,12 @@
 - title: "National Health and Nutrition Examination Survey (NHANES)"
   description: "Cluster of risk by income & education."
   url: "/projects/nhanes/"
-  tags: ["R", "Epidemiology"]
+  tags: ["R", "Epidemiology", "RWE"]
 
 - title: "Global Social Determinants of Health Study (GSDS)"
   description: "Survey on global social determinants of health."
   url: "/projects/gsds/"
-  tags: ["R", "Epidemiology", "Survey"]
+  tags: ["R", "Epidemiology", "Survey", "RWE"]
 
 - title: "Pollyanna"
   description: "Secret Santa Hamiltonian cycle."
