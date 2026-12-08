@@ -5,21 +5,26 @@
     <script src="/assets/js/dark-mode.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Sam Rosenberg</title>
-    <link rel="stylesheet" href="/assets/css/style-left.css">
+    <title>{{ page.title | default: "About" }} | Sam Rosenberg</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="about-page">
     {% include nav.html %}
-        <br>
-        <br>
-  <main>
-    <section class="content">
-      {{ content }}
-    </section>
-  </main>
+    <main class="about-main">
+        <header class="about-hero">
+            {% if page.image %}
+            <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}">
+            {% endif %}
+            <h1>{{ page.title | default: "About" }}</h1>
+        </header>
+
+        <article class="about-body">
+            {{ content }}
+        </article>
+    </main>
     <footer>
         <p>&copy; 2026 Sam Rosenberg. All rights reserved.</p>
     </footer>
