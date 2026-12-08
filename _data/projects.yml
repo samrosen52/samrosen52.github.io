@@ -19,7 +19,7 @@
   tags: ["R", "Epidemiology", "Survey"]
 
 - title: "Pollyanna"
-  description: "Secret Santa Hamiltonian loop."
+  description: "Secret Santa Hamiltonian cycle."
   url: "/projects/pollyanna/"
   tags: ["HTML", "CSS", "Jekyll"]
 
