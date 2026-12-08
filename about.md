@@ -2,6 +2,8 @@
 title: "About"
 layout: about
 permalink: /about/
+image: "/assets/images/profile.jpeg"
+image_alt: "Sam Rosenberg"
 ---
 <br> 
 
