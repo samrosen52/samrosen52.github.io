@@ -6,7 +6,7 @@ summary: "One sentence on what this project is and why it matters."
 tags: ["R", "SQL"]
 role: "Analyst"
 timeline: "Jan to Mar 2026"
-tools: ["R", "DuckDB"]
+tools: ["R", "SQL", "DuckDB"]
 repo: "https://github.com/samrosen52/project-template"
 # demo: "https://example.com"          # optional second button
 # image: "/assets/images/projects/project-name/hero.png"   # optional top image
