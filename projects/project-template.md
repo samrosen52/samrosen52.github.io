@@ -9,7 +9,7 @@ timeline: "Jan to Mar 2026"
 tools: ["R", "SQL", "DuckDB"]
 repo: "https://github.com/samrosen52/project-template"
 # demo: "https://example.com"          # optional second button
-# image: "/assets/images/projects/project-name/hero.png"   # optional top image
+image: "/assets/images/profile.jpg"
 # image_alt: "Describe the image"
 ---
 
