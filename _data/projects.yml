@@ -13,7 +13,7 @@
   url: "/projects/nhanes/"
   tags: ["R", "Epidemiology"]
 
-- title: "Global Social Determinants of Health Study"
+- title: "Global Social Determinants of Health Study (GSDS)"
   description: "Survey on global social determinants of health."
   url: "/projects/gsds/"
   tags: ["R", "Epidemiology", "Survey"]
