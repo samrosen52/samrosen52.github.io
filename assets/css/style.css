@@ -585,3 +585,23 @@ nav { view-transition-name: site-nav; }
         max-width: calc(100vw - 20px);
     }
 }
+
+
+.dropdown-content {
+    background-color: #000;
+    opacity: 1;
+    z-index: 1001;
+    left: 0;
+    width: max-content;
+    max-width: calc(100vw - 20px);
+    box-sizing: border-box;
+}
+
+.dropdown-content a {
+    white-space: normal;
+    background-color: #000;
+}
+
+.dropdown-content a:hover {
+    background-color: #555;
+}
