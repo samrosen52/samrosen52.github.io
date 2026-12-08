@@ -519,7 +519,7 @@ nav { view-transition-name: site-nav; }
 .about-page footer {
     box-sizing: border-box;
     width: 100%;
-    max-width: 760px;
+    max-width: 1000px;
     margin-left: auto;
     margin-right: auto;
     background: color-mix(in srgb, var(--bg) 88%, transparent);
@@ -557,7 +557,7 @@ nav { view-transition-name: site-nav; }
 .about-body img { max-width: 100%; border-radius: 10px; }
 
 .about-page footer {
-    max-width: 760px;
+    max-width: 1000px;
     margin: 0 auto 20px;
     padding: 12px;
     text-align: center;
