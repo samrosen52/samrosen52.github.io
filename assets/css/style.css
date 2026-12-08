@@ -498,3 +498,68 @@ nav { view-transition-name: site-nav; }
         filter: brightness(0.55);
     }
 }
+
+/* ===== About page ===== */
+.about-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url("/assets/images/background.jpg") center / cover no-repeat;
+}
+
+.about-main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 80px 20px 0;
+}
+
+.about-hero,
+.about-body,
+.about-page footer {
+    box-sizing: border-box;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    border-radius: 16px;
+}
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 28px 24px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 { margin: 0; }
+
+.about-hero img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.about-body {
+    padding: 12px 28px 28px;
+    margin-bottom: 20px;
+    text-align: left;
+    line-height: 1.7;
+}
+
+.about-body h2 { margin: 28px 0 8px; }
+.about-body img { max-width: 100%; border-radius: 10px; }
+
+.about-page footer {
+    max-width: 760px;
+    margin: 0 auto 20px;
+    padding: 12px;
+    text-align: center;
+}
+
+:root.dark-mode .about-page::before { filter: brightness(0.55); }
+@media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) .about-page::before { filter: brightness(0.55); }
+}
