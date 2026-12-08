@@ -567,3 +567,21 @@ nav { view-transition-name: site-nav; }
 @media (prefers-color-scheme: dark) {
     :root:not(.light-mode) .about-page::before { filter: brightness(0.55); }
 }
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav a,
+    nav a:link,
+    nav a:visited {
+        padding: 8px 9px;
+        font-size: 0.9rem;
+    }
+
+    /* Keep the Projects menu on screen */
+    .dropdown-content {
+        max-width: calc(100vw - 20px);
+    }
+}
