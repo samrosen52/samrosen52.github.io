@@ -468,7 +468,7 @@ nav { view-transition-name: site-nav; }
     position: fixed;
     inset: 0;
     z-index: -1;
-    background: url("/assets/images/background.jpg") center / cover no-repeat;
+    background: url("/assets/images/background.jpeg") center / cover no-repeat;
 }
 
 /* Rounded see-through panels */
