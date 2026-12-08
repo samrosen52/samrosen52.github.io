@@ -460,3 +460,41 @@ nav { view-transition-name: site-nav; }
     .home a.btn:focus-visible,
     .home a.btn:active { transform: none; }
 }
+
+
+/* Background photo, same as the home page */
+.projects-index::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url("/assets/images/background.jpg") center / cover no-repeat;
+}
+
+/* Rounded see-through panels */
+.projects-index header,
+.projects-index .tag-filters,
+.projects-index .project-grid,
+.projects-index footer {
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    border-radius: 16px;
+}
+
+.projects-index header { padding: 32px 24px; }
+.projects-index .tag-filters { padding: 14px 16px; }
+.projects-index .project-grid { padding: 24px; }
+.projects-index footer { padding: 12px; text-align: center; }
+
+/* Dim the photo in dark mode */
+:root.dark-mode .projects-index::before {
+    filter: brightness(0.55);
+}
+@media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) .projects-index::before {
+        filter: brightness(0.55);
+    }
+}
