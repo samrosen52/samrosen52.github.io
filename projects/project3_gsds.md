@@ -53,11 +53,12 @@ What worked, what you would change, and what comes next.
 
 
 ## Products
+
 Abdalla S, Pickerel M, __Rosenberg SB__, Banda BF, Ettman CK, Galea S. [The prevalence and distribution of traumatic events and stressors: Insights from eight countries.](https://doi.org/10.1002/jts.70109) *Journal of Traumatic Stress* 2026;39,934–949. doi:10.1002/jts.70109
+
+Abdalla SM, Banda B, Pickerel M, __Rosenberg SB__, Sharma S, Galea S. [Loneliness, depression, and generalized anxiety across eight countries.](https://doi.org/10.1007/s00127-025-03029-5) *Social Psychiatry and Psychiatric Epidemiology* 2026;61:909-924. doi:10.1007/s00127-025-03029-5
 
 Abdalla S, Melendez Contreras C, Wang Y, __Rosenberg SB__, Rasool SA, Galea S. [Institutional and social trust across eight countries: distribution across sociodemographic groups and relevance for population health.](https://doi.org/10.1057/s41599-026-07684-0) *Humanities and Social Sciences Communications* 2026;13:1458. doi:10.1057/s41599-026-07684-0
 
-
-
-
+World Health Assembly Presentation
 
