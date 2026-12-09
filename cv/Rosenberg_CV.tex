@@ -1,0 +1,380 @@
+%-------------------------
+% Resume in Latex
+% Author : Sam Rosenberg
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{etaremune}
+\usepackage[normalem]{ulem}
+\usepackage[hidelinks]{hyperref}
+
+%----------PAGE SETTINGS----------
+\pagestyle{fancy}
+\fancyhf{} % Clear default headers and footers
+\fancyfoot[R]{Page \thepage\ of \pageref{LastPage}}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%\pagestyle{fancy}
+%\fancyhf{} % clear all header and footer fields
+%\fancyfoot{}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Samuel B. Rosenberg, MCP, MPH} \\ \vspace{1pt}
+    \small 860-304-4001 $|$ \href{mailto:samrosen52@gmail.com}{\uline{samrosen52@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/sam-rosenberg}{\uline{linkedin.com/in/sam-rosenberg}}
+    \\ \vspace{1pt}
+    \href{https://scholar.google.com/citations?user=EUdZ_ucAAAAJ}{\uline{Google Scholar}} $|$
+    \href{https://orcid.org/0000-0003-0537-9729}
+    {\uline{ORCID: 0000-0003-0537-9729}} $|$
+    \href{https://samrosen52.github.io}{\uline{samrosen52.github.io}}
+    
+    
+\end{center}
+    \small{}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Boston University}{Boston, MA}
+      {Master of City Planning}{Jan. 2022 -- Aug. 2023}
+      \resumeItemListStart
+        \resumeItem{Capstone: Economic Forces Related to Housing in Maplewood Square}
+      \resumeItemListEnd
+    \resumeSubheading
+        {Northeastern University}{Boston, MA}
+        {Master of Public Health in Urban Health}{Sep. 2018 -- Aug. 2020}
+      \resumeItemListStart
+        \resumeItem{Capstone: Systemic Safety Traffic Interventions for Public Health}
+      \resumeItemListEnd
+    \resumeSubSubheading{Certificate in Urban Analytics}{May 2018-May 2019}
+    \resumeSubSubheading{Bachelor of Science in Health Science, Minor in Urban Studies}{Sep. 2014 -- May 2019}
+    \resumeSubheading
+        {Delft University School of Technology}{Delft, Netherlands}
+        {Dialogue of Civilizations in Sustainable Urban Transportation}{Summer 2018}
+    \resumeSubHeadingListEnd
+  
+%-----------RESEARCH EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Research Data Analyst}{Jan. 2025 -- present}
+      {Boston University School of Public Health}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{PI: Eric Rubenstein}
+        \resumeItem{Lead exploratory data analysis and machine learning investigations using Medicaid and Medicare claims data to study ICD-9 and ICD-10 codes associated with intellectual disabilities.}
+        \resumeItem{Engineered parameterized SQL pipelines and a Hive-partitioned Parquet data lake to compress multi-year healthcare claims data and automate ETL across diagnosis and procedure codes.}
+        \resumeItem{Maintain databases on AWS, ensuring compliance with data governance, privacy, and security for electronic health record, Medicare, and Medicaid data.}
+        \resumeItem{Manage invoices, purchase orders, and contracts across two mixed methods studies.}
+        \resumeItem{Use REDCap to determine participant eligibility, creating SOPs and auditing the work of research assistants.}
+        \resumeItem{Collaborate with interdisciplinary research teams composed of community representatives to inform health policy.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Research Data Analyst}{Sep. 2021 -- Dec. 2024}
+      {Boston University School of Public Health}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{PIs: Sandro Galea, Salma Abdalla, Gregory Cohen}
+        \resumeItem{Produced tables, figures, apps, and dashboards for websites, presentations, and publications using R and RShiny.}
+        \resumeItem{Conducted a process evaluation of the Bloomberg Partnership for Healthy Cities through global surveys and interviews to determine effectiveness of policymaking across substance use harm reduction and urban health.}
+        \resumeItem{Developed two agent-based model simulations to estimate how expanding national SNAP and unemployment benefits programs could have reduced the prevalence of poor mental health during the Covid-19 pandemic.}
+        \resumeItem{Designed and implemented five global surveys across 10 countries and 70 cities, assessing multilevel social determinants of health, institutional trust, assets, debts, stressors, traumatic events, and mental health, providing data-driven insights for policy interventions.}
+        \resumeItem{Imputed missing data and performed regression, elastic net, random forest, and other supervised machine learning to assess associations between social determinants and mental health outcomes.}
+        \resumeItem{Consulted World Health Organization, municipal governments, and global nonprofit partners on processes and outcomes related to urban policymaking across transportation safety, food insecurity, air quality, and overdose.}
+        \resumeItem{Managed and mentored twelve research assistants on manuscript writing, data analysis, and questionnaire validation, fostering an inclusive environment with strength in diversity of thought.}
+        \resumeItem{Performed text mining and cluster analysis on publications to gauge thematic trends in systemic racism and Covid-19 research.}
+        \resumeItem{Interpolated FEMA flood data points in QGIS, joining with Hurricane Harvey survey data to gauge the associations between neighborhood flooding, income inequality, and mental health.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {GIS \& Planning Assistant}{June 2021 -- Sep. 2021}
+      {Metropolitan Area Planning Council (MAPC)}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Developed Python and SQL scripts to wrangle data from the U.S. Census API into the MAPC DataCommon to provide Massachusetts communities with actionable U.S. Census data for policy and zoning reforms.}
+        \resumeItem{Validated and refined population simulations to predict housing and workforce growth in Massachusetts municipalities through 2050, supporting long-term urban planning efforts.}
+        \resumeItem{Refined 75 key metrics to assess health, racial justice, and climate resilience, guiding municipal planning and policy interventions across Massachusetts.}
+        \resumeItem{Integrated form-based zoning into the Zoning Atlas and updated the Massachusetts Land Parcel Database, coordinating with municipal leaders and using updated parcel and assessor data.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant, Mass in Motion}{Jan. 2020 -- May 2020}
+      {Massachusetts Department of Public Health}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Developed ArcGIS models and programs to visualize and analyze population reach of intervention sites.}
+        \resumeItem{Led a systematic review on the social environment, urban planning, and health, extending the program’s scope to encompass social cohesion benefits for urban communities.}
+        \resumeItem{Advised 50 community-led food programs in Massachusetts to improve fresh produce access in food deserts and environmental justice areas, increasing local food security.}
+        \resumeItem{Managed pass-through funds and audited community evaluations for quality, ensuring accountable and transparent resource use.}
+    \resumeItemListEnd
+    
+    \resumeSubheading
+      {Research Assistant, Human Performance and Exercise Science Lab}{Sep. 2018 -- May 2019}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{PIs: Diego Arguello, Dinesh John, Stephen Intille}
+        \resumeItem{Developed machine learning models by synchronizing participant tasks with G-force data from twelve channels to reverse-engineer smart wearable movement and posture algorithms.}
+        \resumeItem{Recorded and labeled participant movement through twelve G-force sensors and video camera equipment.}
+        \resumeItem{Administered VO2-max testing and Dual-energy X-ray Absorptiometry (DXA) testing.}
+    \resumeItemListEnd
+    
+    \resumeSubheading
+      {Neuroendocrinology Research Associate}{July 2016 -- June 2017}
+      {Yale University School of Medicine}{New Haven, CT}
+      \resumeItemListStart
+        \resumeItem{PIs: Robert Sherwin, Lisa Parikh, Renata Belfort-DeAguiar, Janice Hwang, Ania Jastreboff}
+        \resumeItem{Analyzed fMRI and PET scan data to study the effects of obesity and diabetes on the human brain.}
+        \resumeItem{Performed difference-in-differences analyses on fMRI data to compare across RCT and intervention arms.}
+        \resumeItem{Established new participant screening procedure and conducted phone screens and informed consents.}
+        \resumeItem{Designed new participant tasks and created new protocols for specimen retrieval.}
+        \resumeItem{Presented an oral research presentation at the \textit{American Diabetes Association 77th Scientific Sessions}.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------TEACHING EXPERIENCE-----------
+\section{Teaching Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Covid-19: A Pop-Up Course Graduate Teaching Assistant}{Summer 2020}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Facilitated course of 200 students and 5 professors, ensuring smooth operation by anticipating technical issues.}
+        \resumeItem{Coordinated twenty guest lecturers on topics like infectious disease surveillance and legal structures of response.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Race, Ethnicity, \& Health Graduate Teaching Assistant}{Spring 2020}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Delivered lectures on race, immigration, citation formatting, and the impacts of terminology on research representation.}
+        \resumeItem{Guided students through two-part research papers tying a racial/ethnic group to a health outcome with culturally-appropriate, evidence-based interventions.}
+        \resumeItem{Transitioned course to online learning and developed future curricula for online and modular learning.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Global Discrimination \& Health Graduate Teaching Assistant}{Fall 2019}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Delivered lectures on citation formatting, global migration, ethnography, and climate change.}
+        \resumeItem{Graded homework assignments and managed Blackboard site, uploading weekly discussion threads and readings.}
+        \resumeItem{Edited drafts of final assignments, ensuring sound foundation of multilevel program proposal.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Introduction to Exercise Science Teaching Assistant}{Spring 2019}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Led laboratory sessions, teaching thirty students how to operate machines and use proper form to prevent injury.}
+        \resumeItem{Instructed students on the principles and applications of body composition measurement tools.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Community \& Public Health Teaching Assistant}{Fall 2018}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Scheduled guest lectures; Delivered lectures on social determinants of health and healthy community design.}
+        \resumeItem{Graded homework assignments and weekly quizzes, updated Blackboard grades, and answered student questions.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Senior Health Educator}{Sep. 2015 -- Sep. 2017}
+      {Peer Health Exchange}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Complemented health education in Boston high schools, teaching the knowledge, skills, and resources to improve students' decision-making skills with engaging workshops centered on peer pressure, sex education, drugs, and alcohol.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------OTHER EXPERIENCE-----------
+\section{Other Experience}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+      {Staff Senate Representative, Epidemiology}{Dec. 2021 -- Dec. 2023}
+      {Boston University School of Public Health}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Chaired the Staff Senate, leading four inclusive work culture initiatives and a quarterly recognition program to enhance staff morale and retention.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {President, MPH Student Advisory Council}{Sep. 2019 -- May 2020}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Developed four programs for MPH student networking, professional development, and staying connected during the pandemic.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Patient Operations Assistant}{Jan. 2018 -- Jan. 2020}
+      {Massachusetts Eye and Ear Infirmary}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Supervised team of co-operative education students, hired new staff, and trained new staff members.}
+        \resumeItem{Maintained patient care areas, ensuring sterility; assisted physicians and nursing staff in operating rooms.}
+        \resumeItem{Managed inventory and ordering of surgical supplies for use in the operating rooms.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Resident Assistant}{Jan. 2017 -- June 2018}
+      {Northeastern University}{Boston, MA}
+      \resumeItemListStart
+        \resumeItem{Designed and executed social programs for first- and second-year residents.}
+        \resumeItem{Monitored residence dormitories, ensuring safety and security; mediated and resolved resident conflicts.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Research Skills}{: Survey Design, Manuscript Writing, Grant Writing, Dashboard Building, Data Visualization, Agent-Based Modeling, Simulation Validation, Policy Evaluation, Project Management} \\
+     \textbf{Software Skills}{: R, RShiny, Python, SQL, HTML/CSS, JavaScript, SPSS, SAS, Stata, ArcGIS, QGIS, Qualtrics, REDCap, Tableau, Excel, VOSviewer, Rayyan} \\
+     \textbf{Analysis Skills}{: Logistic regression, generalized estimating equations, Poisson regression, linear regression, LASSO/elastic net, survival analysis, difference-in-differences, cluster analysis, propensity score matching, inverse probability treatment weighting, raking, factor analysis, random forest, structural equation modeling}
+    }}
+ \end{itemize}
+
+
+
+%-----------PUBLICATIONS-----------
+\section{Peer-Reviewed Publications}
+    \begingroup
+    \renewcommand{\labelenumi}{\theenumi.}
+    \begin{etaremune}[leftmargin=0.2in]
+        \item{Abdalla S, Pickerel M, \textbf{Rosenberg SB}, Banda BF, Ettman CK, Galea S. The prevalence and distribution of traumatic events and stressors: Insights from eight countries. \textit{Journal of Traumatic Stress} 2026;39,934–949. doi:10.1002/jts.70109}
+        \item{Tewolde S, \textbf{Rosenberg SB}, Pescador Jimenez M, Rubenstein E. Brief Report: Alzheimer’s Disease and Related Dementia in People With Intellectually Disability in the United States. \textit{American Journal on Intellectual and Developmental Disabilities} 2026;1-8. doi:10.1080/19447515.2026.2712358}
+        \item{Abdalla SM, Banda B, Pickerel M, \textbf{Rosenberg SB}, Sharma S, Galea S. Loneliness, depression, and generalized anxiety across eight countries. \textit{Social Psychiatry and Psychiatric Epidemiology} 2026;61:909-924. doi:10.1007/s00127-025-03029-5}
+        \item{Abdalla S, Melendez Contreras C, Wang Y, \textbf{Rosenberg SB}, Rasool SA, Galea S. Institutional and social trust across eight countries: distribution across sociodemographic groups and relevance for population health. \textit{Humanities and Social Sciences Communications} 2026;13:1458. doi:10.1057/s41599-026-07684-0}
+        \item{Estrada JAG, Cesare N, Barger K, Sisson EQ, Cole MB, Graham Holmes L, Parker SE, Higgins A, Ncube CN, \textbf{Rosenberg SB}, Scott A, Werler M, Rubenstein E. Fertility Rates Among Women With Intellectual and Developmental Disability Enrolled in Medicaid and/or Medicare, 2011–2022. \textit{Paediatric and Perinatal Epidemiology} 2026;40(3):308-317. doi:10.1111/ppe.70121}
+        \item{\textbf{Rosenberg SB}, Estrada JAG, Tewolde S, Higgins A, Tao J, Levine AA, Sisson EQ, Michals A, Rubenstein E. Medicaid Home and Community Based Services are vital for adults with intellectual and developmental disabilities. \textit{Disability and Health Journal} 2026:19(3):102058. doi:10.1016/j.dhjo.2026.102058}
+        \item{Abdalla S, Voss R, Pickerel M, \textbf{Rosenberg SB}, Rasool A, Abba-Aji M, Ettman CK, Galea S. Methodological differences in measuring post-traumatic stress disorder: a systematic review of the global literature during the Covid-19 pandemic. \textit{SSM - Mental Health} 2025;8:100521. doi:10.1016/j.ssmmh.2025.100521}
+        \item{Tewolde S, \textbf{Rosenberg SB}, Estrada JAG, Pescador Jimenez M, Scott A, Higgins A, Rubenstein E. Epidemiology of Alzheimer disease and related dementia among Medicare and Medicaid enrolled autistic adults, 2011-2019. \textit{Autism Research}. 2025;18:1077-1086. doi:10.1002/aur.70035}
+        \item{Abdalla SM, \textbf{Rosenberg SB}, Maani N, Melendez Contreras C, Yu S, Galea S. Income, education, and the clustering of risk in cardiovascular disease in the US, 1999-2018. \textit{The Lancet Regional Health Americas} 2025;44:101039. doi:10.1016/j.lana.2025.101039}
+        \item{Ettman CK, Abdalla SM, Wang R, \textbf{Rosenberg SB}, Galea S. Generalized anxiety disorder in low-resourced adults: a nationally representative, longitudinal cohort study across the COVID-19 pandemic. \textit{Am J Epidemiol.} 2025;194(3):755-765. doi:10.1093/aje/kwae270}
+        \item{Abdalla SM, Assefa E, \textbf{Rosenberg SB}, Hernandez M, Koya SF, Galea S. Perceptions of the determinants of health across income and urbanicity levels in eight countries. \textit{Commun Med (Lond).} 2024;4(1):107. Published 2024 Jun 6. doi:10.1038/s43856-024-00493-z}
+        \item{Hoang H, Lacadie C, Hwang J, Lam K, Elshafie A, \textbf{Rosenberg SB}, Watt C, Sinha R, Constable RT, Savoye M, Seo D, Belfort-DeAguiar R. Low-calorie diet-induced weight loss is associated with altered brain connectivity and food desire in obesity. \textit{Obesity.} 2024;32(7):1362-1372. doi:10.1002/oby.24046}
+        \item{Abdalla SM, Ettman CK, \textbf{Rosenberg SB}, Wang R, Cohen GH, Galea S. Post-traumatic stress disorder during the Covid-19 pandemic: a national, population-representative, longitudinal study of US adults. \textit{npj Mental Health Research} 2024;3(20). doi:10.1038/s44184-024-00059-w}
+        \item{Cohen GH, Wang R, \textbf{Rosenberg SB}, Sampson L, Lowe SR, Cabral H, Ruggiero K, Galea S. Neighborhood-level economic characteristics and depression and PTSD symptoms among Houstonians who have experienced Hurricane Harvey and COVID-19. \textit{Psychiatry Res.} 2024;333:115766. doi:10.1016/j.psychres.2024.115766}
+        \item{Abdalla SM, Koya SF, \textbf{Rosenberg SB}, Stovall IB, Biermann O, Zeinali Z, Cohen GH, Ettman CK, Galea S. Pandemic stressors and mental health indicators in eight countries. \textit{Soc Psychiatry Psychiatr Epidemiol.} 2023;59(4):585-598. doi:10.1007/s00127-023-02541-w}
+        \item{Abdalla SM, \textbf{Rosenberg SB}, Cohen GH, Ettman CK, Magana L, Nsoesie EO, Sabin LL, Galea S. Disruptions to the social determinants of health and mental health indicators during the pandemic in eight countries. \textit{SSM-Mental Health} 2023;4:100249. doi:10.1016/j.ssmmh.2023.100249}
+        \item{Abdalla SM, Hernandez M, Fazaludeen Koya S, \textbf{Rosenberg SB}, Robbins G, Magana L Nsoesie EO, Sabin L, Galea S. What matters for health? Public views from eight countries. \textit{BMJ Glob Health.} 2022;7(6):e008858. doi:10.1136/bmjgh-2022-008858}
+        \item{Bini J, Parikh L, Lacadie C, Hwang JJ, Shah S, \textbf{Rosenberg SB}, Seo D, Lam K, Hamza M, De Aguiar RB, Constable T, Sherwin RS, Sinha R, Jastreboff AM. Stress-level glucocorticoids increase fasting hunger and decrease cerebral blood flow in regions regulating eating. \textit{NeuroImage: Clinical} 2022;36:103202. doi:10.1016/j.nicl.2022.103202}
+
+\end{etaremune}
+\endgroup
+
+
+%-----------CONFERENCE ABSTRACTS, POSTERS, & ORAL PRESENTATIONS-----------
+\section{Conference Abstracts, Posters, \& Oral Presentations}
+    \begingroup
+    \renewcommand{\labelenumi}{\theenumi.}
+    \begin{etaremune}[leftmargin=0.2in]
+        \item{Graham Holmes L, Scott A, Rubenstein E, \textbf{Rosenberg S}, Estrada J. The role of Medicaid Home and Community Based Services supporting autistic women during pregnancy between 2016 and 2022. \textit{International Society for Autism Research} 2026;425.018. Accessed October 20, 2026. \nolinkurl{https://cdn.ymaws.com/www.autism-insar.org/resource/resmgr/2026_annual_meeting/INSAR2026_Program_Book_as_of.pdf}}
+        \item{Arguello DJ, \textbf{Rosenberg S}, John D. Accuracy of first-person point-of-view video from a body-worn camera as a criterion for free-living human physical behavior activity type and context labeling. \textit{International Society for the Measurement of Physical Behaviour} 2019;2-16. Accessed November 27, 2026. \nolinkurl{https://ismpb.org/wp-content/uploads/2020/01/ICAMPAM2019PosterAbstracts.pdf}}
+        \item{Lam W, Seo D, Lacadie C, Schmidt CP, \textbf{Rosenberg S}, Hoang H, Hwang J, Constable T, Savoye M, Sinha R, Sherwin R, Belfort-DeAguiar R. Short-term weight loss undermines brain regulation of food consumption. \textit{Diabetes} 2018;67(Supplement 1):1802-P. doi:10.2337/db18-1802-P}
+        \item{Groskreutz D, Sinha R, Lacadie C, Lam W, Hamza M, Schmidt CP, Seo D, Hwang J, Belfort-Deaguiar R, Leventhal J, \textbf{Rosenberg S}, Parikh L, Constable T, Sherwin R, Jastreboff AM. Hyperinsulinemia invokes greater brain perfusion in reward and motivation regions in obesity. \textit{Diabetes.} 2018;67(Supplement 1):365-OR. doi:10.2337/db18-365-OR}
+        \item{Lam W, Hamza M, Lacadie C, Schmidt C, Belfort-DeAguiar R, Hwang JJ, Seo D, \textbf{Rosenberg S}, Parikh L, Constable RT, Sinha R, Sherwin RS, Jastreboff AM. Does hyperinsulinemia in obesity elicit brain responses that provoke greater motivation for food? \textit{Diabetes} 2017;66:LB87-LB87.}
+        \item{Lam W, Seo D, Schmidt C, \textbf{Rosenberg S}, Hamza M, Parikh L, Lacadie C, Hwang JJ, Constable T, Sinha R, Sherwin RS, Belfort-DeAguiar R. Lowering blood glucose level diminishes brain responses in decision-making areas while promoting food desire in T2D patients. \textit{Diabetes} 2017;66:A499-A499.}
+        \item{Parikh L, \textbf{Rosenberg S}, Jastreboff AM, Hamza M, Lam K, Lacadie C, Seo D, Belfort-DeAguiar R, Hwang JJ, Constable T, Sinha R, Sherwin RS. Stress-level increments in peripheral glucocorticoids affect brain regions that regulate feeding. \textit{Diabetes} 2017;66:A498-A498.}
+        \item{Hamza MA, Hwang JJ, Lacadie C, Seo D, Parikh L, Schmidt C, Belfort-Deaguiar R, Lam W, \textbf{Rosenberg S}, Constable T, Sinha R, Sherwin RS. Stress perception and parietal lobe connectivity in type 1 diabetes. \textit{Diabetes} 2017;66:A42-A42.}
+        \item{\textbf{Rosenberg S}, Savoye M, Seo D, Schmidt C, Lam W, Hoang H, Hamza M, Parikh L, Lacadie C, Hwang JJ, Constable T, Sinha R, Sherwin RS. Brain responses to postprandial glucose levels influence weight loss. \textit{Diabetes} 2017;66:A38-A38.}
+            
+            
+\end{etaremune}
+\endgroup
+
+
+
+%-------------------------------------------
+\end{document}
