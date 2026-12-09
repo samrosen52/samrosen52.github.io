@@ -10,5 +10,5 @@ permalink: /cv/
 
 <iframe class="cv-frame" src="/assets/Rosenberg_CV.pdf#view=FitH" title="Sam Rosenberg CV">
   This browser does not support embedded PDFs.
-  <a href="/assets/CV.pdf">Download the PDF</a>.
+  <a href="/assets/Rosenberg_CV.pdf">Download the PDF</a>.
 </iframe>
