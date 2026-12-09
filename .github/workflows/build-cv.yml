@@ -1,0 +1,41 @@
+name: Build CV
+
+on:
+  push:
+    paths:
+      - "cv/**"             # rebuild whenever anything in the cv folder changes
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # If your CV is stitched together from spreadsheets with a script,
+      # run it here so it writes cv/CV.tex first. For example:
+      # - run: python3 cv/build_tex.py
+      # - run: Rscript cv/build_tex.R
+
+      - name: Compile the LaTeX
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: Rosenberg_CV.tex
+          working_directory: cv
+
+      - name: Commit the PDF
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp cv/CV.pdf assets/CV.pdf
+          if [ -z "$(git status --porcelain assets/Rosenberg_CV.pdf)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/Rosenberg_CV.pdf
+          git commit -m "Update CV"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
