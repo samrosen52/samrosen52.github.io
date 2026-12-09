@@ -605,3 +605,34 @@ nav { view-transition-name: site-nav; }
 .dropdown-content a:hover {
     background-color: #555;
 }
+
+/* Add to the bottom of style.css */
+.about-body .cv-frame {
+    display: block;
+    width: 100%;
+    height: 85vh;
+    min-height: 600px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+}
+
+.about-body .cv-actions { text-align: center; margin: 16px 0; }
+
+.about-body a.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+.about-body a.btn:hover,
+.about-body a.btn:focus-visible { transform: scale(0.95); }
+
+@media (prefers-reduced-motion: reduce) {
+    .about-body a.btn { transition: none; }
+    .about-body a.btn:hover,
+    .about-body a.btn:focus-visible { transform: none; }
+}
