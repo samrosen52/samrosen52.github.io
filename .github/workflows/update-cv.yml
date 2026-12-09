@@ -14,12 +14,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      
+      - name: Check and clean the Overleaf link
+        id: link
+        env:
+          RAW: ${{ secrets.OVERLEAF_URL || vars.OVERLEAF_URL }}
+        run: |
+          if [ -z "$RAW" ]; then
+            echo "::error::OVERLEAF_URL is empty. Check the name is exactly OVERLEAF_URL and that it was saved under Actions secrets or variables."
+            exit 1
+          fi
+          # Strip quotes, spaces, line breaks, and anything after ? or #
+          url=$(printf '%s' "$RAW" | tr -d '"'"'"' \r\n' | sed 's/[?#].*//')
+          case "$url" in
+            https://www.overleaf.com/read/*) ;;
+            *)
+              echo "::error::The link does not start with https://www.overleaf.com/read/ . It is probably a project link (/project/...) or a different link type. Use Share > Link sharing > view-only link."
+              exit 1 ;;
+          esac
+          echo "::add-mask::$url"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
 
       - name: Download the latest PDF from Overleaf
         uses: Sbrjt/overleaf-resume-syncer@v2
         with:
-          # Works whether you saved the link as a secret or a variable
-          overleaf_url: ${{ secrets.OVERLEAF_URL || vars.OVERLEAF_URL }}
-
-      - name: Show what the sync produced
-        run: git status --short && ls -la *.pdf assets/*.pdf 2>/dev/null || true
+          overleaf_url: ${{ steps.link.outputs.url }}
