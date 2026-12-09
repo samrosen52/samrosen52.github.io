@@ -1,24 +1,8 @@
 ---
-title: "NHANES"
+title: "NHANES Cardiovascular Risk Clustering Across Income and Education"
 layout: project
 permalink: /projects/nhanes/
----
-
-## Overview
-
-
-## Features
-- Feature 1
-- Feature 2
-- Feature 3
-
-[Check it out](https://github.com/samrosen52/NHANES)
-
----
-title: "NHANES Cardiovascular Risk Clustering"
-layout: project
-permalink: /projects/nhanes/
-summary: "This cardiovascular health study examined how income and education interact to produce different health outcomes."
+summary: "This cardiovascular health study examined how income and education intersect to produce different health outcomes."
 tags: ["R", "Epidemiology", "RWE"]
 role: "Analyst"
 timeline: "Mar 2023 to Mar 2024"
