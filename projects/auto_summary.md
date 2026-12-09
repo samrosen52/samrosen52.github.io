@@ -9,8 +9,8 @@ timeline: "Sep 2025 to Mar 2025"
 tools: ["R", "SQL", "DuckDB"]
 repo: "https://github.com/samrosen52/project-template"
 demo: "https://example.com"          # optional second button
-image: "/assets/images/profile.jpg"
-image_alt: "Describe the image"
+# image: "/assets/images/profile.jpg"
+# image_alt: "Describe the image"
 ---
 
 ## Overview
