@@ -484,7 +484,7 @@ nav { view-transition-name: site-nav; }
     border-radius: 16px;
 }
 
-.projects-index header {margin-top: 28px; padding: 32px 24px; }
+.projects-index header {margin-top: 29px; padding: 32px 24px; }
 .projects-index .tag-filters { padding: 14px 16px; }
 .projects-index .project-grid { padding: 24px; }
 .projects-index footer { padding: 12px; text-align: center; }
