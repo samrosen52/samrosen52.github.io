@@ -31,7 +31,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp cv/CV.pdf assets/CV.pdf
+          cp cv/Rosenberg_CV.pdf assets/Rosenberg_CV.pdf
           if [ -z "$(git status --porcelain assets/Rosenberg_CV.pdf)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
