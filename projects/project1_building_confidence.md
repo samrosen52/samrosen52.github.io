@@ -4,14 +4,77 @@ layout: project
 permalink: /projects/building-confidence/
 ---
 
-# Project 1: Building Confidence
+# Building Confidence
 
-This R package depends on duckdb and DBI to navigate variables within data lakes. It also helps create confidence intervals for different types of variables.
+This R package depends on duckdb, DBI, and [`auto_summary`](/projects/auto-summary/) to create weighted sums and confidence intervals for any selected variable in a dataset.
 
 ## Features
-- Data exploration arm grabs a number of rows to study outcomes.
 - Parameterized SQL query arm creates weighted summaries of selected analysis variables.
 - Statistical arm calculates confidence intervals and p-values for both numeric and categorical variables.
+
+
+---
+title: "Building Confidence"
+layout: project
+permalink: "/projects/building-confidence/"
+summary: "Building confidence intervals without loading in large datasets."
+tags: ["R", "SQL"]
+role: "Creator; Analyst"
+timeline: "Oct 2026 to Dec 2026"
+tools: ["R", "SQL", "DuckDB"]
+repo: "https://github.com/samrosen52/building-confidence"
+# demo: "https://example.com"          # optional second button
+# image: "/assets/images/profile.jpg"
+# image_alt: "Describe the image"
+---
+
+## Overview
+
+The `building_confidence` package in R forms the core of my day-to-day research work. Helper functions automate SQL pulls and reduce memory strain in shared environments. This project required building a zstd-compressed, hive-partitioned data lake mirror of the SAS7bdat structure that the rest of my lab used. With this package, I can easily create unweighted or weighted descriptive tables for any project.
+
+## The problem
+
+After creating my [`auto_summary`](/projects/auto-summary/) package, I needed a way to incorporate weighting into my dataset. Weights come in many names. Survey weights match the sample distribution to a population of interest. Inverse probability of treatment weights (IPTW) use propensity score weighting to construct pseudo-populations and counterfactual worlds. It's hard to do this kind of weighting, and quickly create different types of confidence intervals on large datasets.
+
+## Approach
+
+Many of my past survey projects used the `gtsummary` package. I love its style, but I could not use it with the terabytes of files that I work with now.
+
+First, I created a base function to calculate weighted statistics across many variables. Like the [`auto_summary`](/projects/auto-summary/) package, I had to find ways to pull quick summaries of chosen variables. This time, I decided that it would be better to pull all the variables at once instead of through loops.
+
+<figure>
+  <img src="/assets/images/projects/project-name/figure-1.png" alt="Describe the figure">
+  <figcaption>Caption for the figure.</figcaption>
+</figure>
+
+Second, I performed statistics on these variables, calculating weighted proportions, variances, and design effects.
+
+Third, I created a way to apply profile confidence intervals to the weighted summary table.
+
+Fourth, I created a way to apply the profile confidence intervals across all the variables in the weighted summary table at once.
+
+Finally, I created a way to calculate p-values for both categorical and numeric variables. I selected second-degree Rao-Scott Chi-square with a Satterwaithe saddle for categorical variables and a weighted t-test for numeric variables.
+
+
+## Results
+
+What came out of it: findings, a tool, or something people can use.
+
+<div class="image-row">
+  <figure>
+    <img src="/assets/images/projects/project-name/result-1.png" alt="Describe the image">
+    <figcaption>First result</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/projects/project-name/result-2.png" alt="Describe the image">
+    <figcaption>Second result</figcaption>
+  </figure>
+</div>
+
+## Reflection
+
+What worked, what you would change, and what comes next.
+
 
 
 ## Overview & Context
