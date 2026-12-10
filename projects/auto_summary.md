@@ -5,7 +5,7 @@ permalink: "/projects/auto-summary/"
 summary: "One sentence on what this project is and why it matters."
 tags: ["R", "SQL"]
 role: "Analyst"
-timeline: "Sep 2025 to Mar 2025"
+timeline: "Sep 2025 to Mar 2026"
 tools: ["R", "SQL", "DuckDB"]
 repo: "https://github.com/samrosen52/project-template"
 demo: "https://example.com"          # optional second button
