@@ -1,21 +1,6 @@
 ---
 title: "Building Confidence"
 layout: project
-permalink: /projects/building-confidence/
----
-
-# Building Confidence
-
-This R package depends on duckdb, DBI, and [`auto_summary`](/projects/auto-summary/) to create weighted sums and confidence intervals for any selected variable in a dataset.
-
-## Features
-- Parameterized SQL query arm creates weighted summaries of selected analysis variables.
-- Statistical arm calculates confidence intervals and p-values for both numeric and categorical variables.
-
-
----
-title: "Building Confidence"
-layout: project
 permalink: "/projects/building-confidence/"
 summary: "Building confidence intervals without loading in large datasets."
 tags: ["R", "SQL"]
@@ -75,6 +60,12 @@ What came out of it: findings, a tool, or something people can use.
 
 What worked, what you would change, and what comes next.
 
+
+
+
+## Features
+- Parameterized SQL query arm creates weighted summaries of selected analysis variables.
+- Statistical arm calculates confidence intervals and p-values for both numeric and categorical variables.
 
 
 ## Overview & Context
