@@ -12,10 +12,8 @@ demo: "https://example.com"          # optional second button
 # image: "/assets/images/profile.jpg"
 # image_alt: "Describe the image"
 ---
-
 ## Overview
-
-Two or three sentences: what you made and who it is for.
+`auto_summary` helps explore the variables in `.parquet` datasets.
 
 ## The problem
 
@@ -48,3 +46,5 @@ What came out of it: findings, a tool, or something people can use.
 ## Reflection
 
 What worked, what you would change, and what comes next.
+
+`auto_summary` is a project I made that is a precursor to `building_confidence`.
