@@ -47,4 +47,4 @@ What came out of it: findings, a tool, or something people can use.
 
 What worked, what you would change, and what comes next.
 
-`auto_summary` is a project I made that is a precursor to `building_confidence`.
+`auto_summary` is a project I made that is a precursor to `building_confidence`. `auto_summary` is ideal for calculating frequencies and proportions on unweighted data. 
