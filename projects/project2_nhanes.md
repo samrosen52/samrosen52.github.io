@@ -17,14 +17,19 @@ repo: "https://github.com/samrosen52/NHANES"
 
 Income, education, and the clustering of risk in cardiovascular disease in the US, 1999-2018.
 
-
 ## The problem
 
-What needed solving, and what you learned from background research.
-
-- Similar papers had been written by the lab in the past.
+The risk of cardiovascular disease by wealth is a well-studied topic, as is the risk of cardiovascular disease by education. What is less known was the risk of cardiovascular disease by the intersection of wealth and education.
 
 ## Approach
+
+Similar papers were written by members of the lab in the past. My managers originally pitched the paper as being focused on the interaction between income and education, examining the heterogeneity of cardiovascular disease prevalence between the top 20% of incomes and bottom 80% of incomes versus the top 20% of education versus the bottom 80% of education. Since interpreting an interaction term in a regression may not be as clear to media groups, I wanted to show it differently.
+
+The threshold for the top 20% of income was an income five times the poverty rate or greater. The threshold for the top 20% of education was a graduate degree or higher.
+
+Rather than two binary groups, I broke the variable into four: top 20% of income and top 20% of education; top 20% of income and bottom 80% of education; bottom 80% of income and top 20% of education; and bottom 80% of income and bottom 80% of education.
+
+This paper also had one of the most laborious revise-and-resubmit specifications of any paper I have written. However, once I followed the reviewers' recommendations, I found that I produced a stronger paper.
 
 How you tackled it. Keep it to the main steps.
 
